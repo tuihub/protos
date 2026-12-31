@@ -13,8 +13,8 @@
   },
   "homepage": "https://github.com/tuihub/protos#readme",
   "dependencies": {
-    "@grpc/grpc-js": "^1.14.4",
-    "google-protobuf": "^4.0.2",
+    "@grpc/grpc-js": "^1.14.7",
+    "google-protobuf": "^4.0.3",
     "grpc-tools": "^1.13.1",
     "ts-protoc-gen": "^0.15.0"
   },
